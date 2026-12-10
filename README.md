@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Image Steganography in C
 
 ## Overview
@@ -87,3 +88,7 @@ The sample project files include a source image (`beautiful.bmp`), an encoded im
 **Charan Teja**
 
 GitHub: https://github.com/charanteja-ks
+=======
+# Image-Steganography
+Image Steganography project using C
+>>>>>>> d45f42d36076c6d9183e7ae7391c336f37f9e9b3
